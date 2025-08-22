@@ -1,0 +1,11 @@
+{
+  "files.associations": {
+    "turbo.json": "json"
+  },
+  "json.schemas": [
+    {
+      "fileMatch": ["turbo.json"],
+      "url": "https://turbo.build/schema.json"
+    }
+  ]
+}

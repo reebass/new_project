@@ -1,0 +1,15 @@
+{
+  "name": "rpghabit",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "turbo run start:dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint"
+  },
+  "devDependencies": {
+    "@types/node": "^22.17.2",
+    "turbo": "^2.0.0",
+    "typescript": "^5.9.2"
+  }
+}
